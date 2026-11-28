@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0020-valid-parentheses) |
 | [0387-first-unique-character-in-a-string](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0387-first-unique-character-in-a-string) |
+| [0402-remove-k-digits](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0402-remove-k-digits) |
 | [0657-robot-return-to-origin](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0709-to-lower-case) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0682-baseball-game) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0907-sum-of-subarray-minimums) |
@@ -170,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0907-sum-of-subarray-minimums) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/prathamrajak04/LeetCodeSubmissions/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
