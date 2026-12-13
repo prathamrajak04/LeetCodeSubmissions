@@ -2,23 +2,19 @@ import java.util.*;
 
 class Solution {
     public int[] nextGreaterElement(int[] nums1, int[] nums2) {
-        Map<Integer, Integer> map = new HashMap<>();
-        Deque<Integer> stack = new ArrayDeque<>();
+        Map<Integer, Integer> nge = new HashMap<>();
+        Deque<Integer> st = new ArrayDeque<>();
 
-        for (int i = nums2.length - 1; i >= 0; i--) {
-            int x = nums2[i];
-
-            while (!stack.isEmpty() && stack.peek() <= x) {
-                stack.pop();
+        for (int num : nums2) {
+            while (!st.isEmpty() && st.peek() < num) {
+                nge.put(st.pop(), num);
             }
-
-            map.put(x, stack.isEmpty() ? -1 : stack.peek());
-            stack.push(x);
+            st.push(num);
         }
 
         int[] ans = new int[nums1.length];
         for (int i = 0; i < nums1.length; i++) {
-            ans[i] = map.get(nums1[i]);
+            ans[i] = nge.getOrDefault(nums1[i],-1);
         }
         return ans;
     }
